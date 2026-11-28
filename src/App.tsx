@@ -1,9 +1,13 @@
+import { Heading } from "./components/Heading";
+import "./styles/global.css";
+import "./styles/theme.css";
+
 export function App() {
   console.log("Oi");
 
   return (
-    <div>
-      <h1>Olá mundo ( do App ) !</h1>
+    <>
+      <Heading />
       <p>
         Loren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
         dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
@@ -20,6 +24,6 @@ export function App() {
         dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
         dolor sit amet
       </p>
-    </div>
+    </>
   );
 }

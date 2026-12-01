@@ -7,22 +7,15 @@ export function App() {
 
   return (
     <>
-      <Heading />
+      <Heading> Hello World 1! </Heading>
+      <Heading> Hello World 2! </Heading>
+      <Heading> Hello World 3! </Heading>
+
       <p>
-        Loren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolorLoren ipsum dolor sit amet Loren ipsum dolor sit amet Loren ipsum
-        dolor sit amet
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Quisquam, quod.
       </p>
     </>
   );

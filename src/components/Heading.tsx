@@ -1,6 +1,7 @@
 import styles from "./Heading.module.css";
 
-export function Heading(props) {
-  console.log(props);
+type HeadingProps = { children: string };
+
+export function Heading(props: HeadingProps) {
   return <h1 className={styles.cyan}>{props.children}</h1>;
 }

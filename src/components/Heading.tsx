@@ -1,7 +1,7 @@
 import styles from "./Heading.module.css";
 
-type HeadingProps = { children: string };
+type HeadingProps = { children: React.ReactNode };
 
 export function Heading(props: HeadingProps) {
-  return <h1 className={styles.cyan}>{props.children}</h1>;
+  return <h1 className={styles.heading}>{props.children}</h1>;
 }
